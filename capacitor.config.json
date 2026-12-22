@@ -1,0 +1,8 @@
+{
+  "appId": "com.drumtuner.pro",
+  "appName": "DrumTuner Pro",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  }
+}
